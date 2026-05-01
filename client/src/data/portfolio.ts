@@ -61,7 +61,7 @@ export const portfolio = {
     phone: "+355 68 401 3104",
     github: "https://github.com/Ergi004",
     linkedin: "#",
-    resumePath: "/Ergi-Lama-Resume%20(1).pdf",
+    resumePath: "/resume.pdf",
     availability: "Currently available for full-stack roles and freelance collaborations",
     headline:
       "Full-Stack Software Developer building scalable web platforms, admin dashboards, e-commerce systems, and mobile-first applications.",
