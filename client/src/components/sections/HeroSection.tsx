@@ -14,7 +14,7 @@ export function HeroSection() {
           <p className="mt-8 text-sm uppercase tracking-[0.42em] text-slate-400">
             Hi, I&apos;m {portfolio.person.name}
           </p>
-          <h1 className="mt-4 max-w-4xl font-display text-5xl leading-none text-white sm:text-6xl lg:text-7xl">
+          <h1 className="mt-4 max-w-4xl font-display text-4xl leading-none text-white sm:text-5xl lg:text-6xl">
             {portfolio.person.headline}
           </h1>
           <p className="mt-8 max-w-2xl text-lg leading-8 text-slate-300">
